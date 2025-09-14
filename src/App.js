@@ -1,0 +1,59 @@
+import React, { useState } from "react";
+import "./App.css";
+
+function App() {
+  const [count, setCount] = useState(0);
+
+  return (
+    <div className="App">
+      <header className="App-header">
+        <h1>🚀 Welcome to AWS Amplify!</h1>
+        <p>This is a basic React application ready for deployment.</p>
+
+        <div className="counter-section">
+          <h2>Interactive Counter</h2>
+          <div className="counter-display">
+            <span className="count-number">{count}</span>
+          </div>
+          <div className="button-group">
+            <button
+              className="btn btn-primary"
+              onClick={() => setCount(count + 1)}
+            >
+              Increment
+            </button>
+            <button
+              className="btn btn-secondary"
+              onClick={() => setCount(count - 1)}
+            >
+              Decrement
+            </button>
+            <button className="btn btn-reset" onClick={() => setCount(0)}>
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <div className="features">
+          <h3>✨ Features</h3>
+          <ul>
+            <li>✅ React 18 with modern hooks</li>
+            <li>✅ Responsive design</li>
+            <li>✅ AWS Amplify ready</li>
+            <li>✅ Production build optimized</li>
+          </ul>
+        </div>
+
+        <div className="deployment-info">
+          <h3>🚀 Deployment Status</h3>
+          <p>This app is ready to be deployed to AWS Amplify!</p>
+          <div className="status-badge">
+            <span className="status-text">Ready for Deployment</span>
+          </div>
+        </div>
+      </header>
+    </div>
+  );
+}
+
+export default App;
